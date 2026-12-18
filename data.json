@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "name": "NRCS Central Blood Bank",
+    "area": "Soalteemode, Kathmandu",
+    "category": "Red Cross",
+    "phone": "01-5388485 / 01-5388486",
+    "hours": "7 AM-7 PM daily; emergency 24/7",
+    "distanceKm": null
+  },
+  {
+    "id": 2,
+    "name": "Teaching Hospital Blood Bank",
+    "area": "Maharajgunj, Kathmandu",
+    "category": "Government hospital",
+    "phone": "01-4410911",
+    "hours": "Not yet verified - call to confirm",
+    "distanceKm": null
+  },
+  {
+    "id": 3,
+    "name": "Bir Hospital Blood Bank",
+    "area": "New Road, Kathmandu",
+    "category": "Government hospital",
+    "phone": "01-4221119",
+    "hours": "Not yet verified - call to confirm",
+    "distanceKm": null
+  },
+  {
+    "id": 4,
+    "name": "Civil Hospital Blood Bank",
+    "area": "Minbhawan, Kathmandu",
+    "category": "Government hospital",
+    "phone": "01-4107000",
+    "hours": "Not yet verified - call to confirm",
+    "distanceKm": null
+  },
+  {
+    "id": 5,
+    "name": "Prasuti Griha Blood Bank",
+    "area": "Thapathali, Kathmandu",
+    "category": "Government hospital",
+    "phone": "01-4260405",
+    "hours": "Not yet verified - call to confirm",
+    "distanceKm": null
+  },
+  {
+    "id": 6,
+    "name": "Gangalal Hospital Blood Bank",
+    "area": "Bansbari, Kathmandu",
+    "category": "Government hospital",
+    "phone": "01-4371322",
+    "hours": "Not yet verified - call to confirm",
+    "distanceKm": null
+  },
+  {
+    "id": 7,
+    "name": "Patan Hospital Blood Bank",
+    "area": "Patan, Lalitpur",
+    "category": "Government hospital",
+    "phone": "01-5522295",
+    "hours": "Not yet verified - call to confirm",
+    "distanceKm": null
+  },
+  {
+    "id": 8,
+    "name": "Nepal Police Hospital Blood Bank",
+    "area": "Maharajgunj, Kathmandu",
+    "category": "Security-force hospital",
+    "phone": "01-5971944",
+    "hours": "Not yet verified - call to confirm",
+    "distanceKm": null
+  },
+  {
+    "id": 9,
+    "name": "Birendra Army Hospital Blood Bank",
+    "area": "Chhauni, Kathmandu",
+    "category": "Security-force hospital",
+    "phone": "01-4271941",
+    "hours": "Not yet verified - call to confirm",
+    "distanceKm": null
+  },
+  {
+    "id": 10,
+    "name": "Frontline Hospital Blood Bank",
+    "area": "Old Baneshwor, Kathmandu",
+    "category": "Private hospital",
+    "phone": "01-5970132",
+    "hours": "Not yet verified - call to confirm",
+    "distanceKm": null
+  },
+  {
+    "id": 11,
+    "name": "Himal Hospital Blood Bank",
+    "area": "Gyaneshwor, Kathmandu",
+    "category": "Private hospital",
+    "phone": "986-2737316",
+    "hours": "Not yet verified - call to confirm",
+    "distanceKm": null
+  },
+  {
+    "id": 12,
+    "name": "Grande Hospital Blood Bank",
+    "area": "Dhapasi, Kathmandu",
+    "category": "Private hospital",
+    "phone": "01-5159266",
+    "hours": "Not yet verified - call to confirm",
+    "distanceKm": null
+  },
+  {
+    "id": 13,
+    "name": "Nepal Mediciti Hospital Blood Bank",
+    "area": "Nakhkhu, Lalitpur",
+    "category": "Private hospital",
+    "phone": "01-4217766",
+    "hours": "Not yet verified - call to confirm",
+    "distanceKm": null
+  },
+  {
+    "id": 14,
+    "name": "Nepal Medical College Blood Bank",
+    "area": "Gokarneshwor, Kathmandu",
+    "category": "Private hospital",
+    "phone": "01-4911008",
+    "hours": "Not yet verified - call to confirm",
+    "distanceKm": null
+  },
+  {
+    "id": 15,
+    "name": "Kathmandu Medical College Blood Bank",
+    "area": "Sinamangal, Kathmandu",
+    "category": "Private hospital",
+    "phone": "01-4469064",
+    "hours": "Not yet verified - call to confirm",
+    "distanceKm": null
+  }
+]
