@@ -15,8 +15,8 @@ const esc = (text) => String(text).replace(/[&<>"']/g, (c) =>
   ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
 // ---- filtering, sorting ----
-const matchesQuery = ({ name, area }) =>
-  `${name} ${area}`.toLowerCase().includes(state.query.trim().toLowerCase());
+const matchesQuery = ({ name, area, phone }) =>
+  `${name} ${area} ${phone}`.toLowerCase().includes(state.query.trim().toLowerCase());
 
 const matchesCategory = ({ category }) =>
   state.category === "all" || category === state.category;
