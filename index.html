@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BloodConnect Nepal | Find blood donation centers in Kathmandu Valley</title>
+<meta name="description" content="Find blood banks and donation centers in Kathmandu Valley with contact numbers and categories.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#centers">Skip to centers</a>
+<header class="site-header">
+  <p class="brand">BloodConnect Nepal</p>
+  <nav aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#centers">Centers</a>
+    <a href="#report">Report a center</a>
+  </nav>
+</header>
+<main>
+  <section class="hero">
+    <h1>Find a blood donation center near you</h1>
+    <p>Blood banks and donation centers in Kathmandu Valley, with phone numbers you can call before you go.</p>
+  </section>
+
+  <section id="about" class="about" aria-labelledby="about-h">
+    <h2 id="about-h">Why this matters (SDG 3: Good Health and Well-being)</h2>
+    <p>Hospitals in Nepal run short of blood during festivals and emergencies. In 2025 the Nepal Red Cross Society reported empty stocks of whole blood at its Central Blood Transfusion Service and asked healthy adults aged 18 and above to donate. Knowing where to go and who to call saves time when it counts.</p>
+    <p><small>Source: The Himalayan Times, "Nepal Red Cross appeals for blood donors as hospital stocks run dry".</small></p>
+  </section>
+
+  <section id="centers" aria-labelledby="centers-h">
+    <h2 id="centers-h">Donation centers</h2>
+    <div class="controls">
+      <label>Search by name or area
+        <input type="search" id="search" placeholder="e.g. Baneshwor">
+      </label>
+      <label>Category
+        <select id="category"><option value="all">All categories</option></select>
+      </label>
+      <label>Sort by distance
+        <select id="sort">
+          <option value="asc">Nearest first</option>
+          <option value="desc">Farthest first</option>
+        </select>
+      </label>
+      <label class="check"><input type="checkbox" id="favOnly"> Favourites only</label>
+    </div>
+    <p id="summary" class="summary" aria-live="polite"></p>
+    <p id="message" class="message" role="status" hidden></p>
+    <div id="cards" class="cards"></div>
+  </section>
+
+  <section id="report" aria-labelledby="report-h">
+    <h2 id="report-h">Report a new center</h2>
+    <form id="reportForm" novalidate>
+      <div class="field"><label for="fName">Center name</label>
+        <input id="fName" name="name" type="text" required><span class="error" id="eName"></span></div>
+      <div class="field"><label for="fArea">Area</label>
+        <input id="fArea" name="area" type="text" required><span class="error" id="eArea"></span></div>
+      <div class="field"><label for="fCategory">Category</label>
+        <select id="fCategory" name="category" required></select><span class="error" id="eCategory"></span></div>
+      <div class="field"><label for="fPhone">Public phone number</label>
+        <input id="fPhone" name="phone" type="tel" required><span class="error" id="ePhone"></span></div>
+      <div class="field"><label for="fHours">Opening hours</label>
+        <input id="fHours" name="hours" type="text" required><span class="error" id="eHours"></span></div>
+      <div class="field"><label for="fDistance">Distance from you (km)</label>
+        <input id="fDistance" name="distanceKm" type="number" min="0" step="0.1" required><span class="error" id="eDistance"></span></div>
+      <button type="submit">Add center</button>
+    </form>
+  </section>
+</main>
+<footer><p>Contact numbers come from public listings. Call to confirm before you travel. See sources.md.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
