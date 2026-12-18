@@ -6,7 +6,7 @@
     "category": "Red Cross",
     "phone": "01-5388485 / 01-5388486",
     "hours": "7 AM-7 PM daily; emergency 24/7",
-    "distanceKm": null
+    "distanceKm": 1.7
   },
   {
     "id": 2,
@@ -15,7 +15,7 @@
     "category": "Government hospital",
     "phone": "01-4410911",
     "hours": "Not yet verified - call to confirm",
-    "distanceKm": null
+    "distanceKm": 4.4
   },
   {
     "id": 3,
@@ -24,7 +24,7 @@
     "category": "Government hospital",
     "phone": "01-4221119",
     "hours": "Not yet verified - call to confirm",
-    "distanceKm": null
+    "distanceKm": 3.4
   },
   {
     "id": 4,
@@ -33,7 +33,7 @@
     "category": "Government hospital",
     "phone": "01-4107000",
     "hours": "Not yet verified - call to confirm",
-    "distanceKm": null
+    "distanceKm": 3.0
   },
   {
     "id": 5,
@@ -42,7 +42,7 @@
     "category": "Government hospital",
     "phone": "01-4260405",
     "hours": "Not yet verified - call to confirm",
-    "distanceKm": null
+    "distanceKm": 1.7
   },
   {
     "id": 6,
