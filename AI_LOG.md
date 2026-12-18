@@ -20,7 +20,7 @@ AI tool used: Claude (Anthropic), in the chat app. I used it to plan the project
 
 ## One feature I wrote or rewrote myself
 
-WRITE THIS YOURSELF. Pick one real feature and describe what you did in your own words. Examples: change the sort so it also works on another field, add a new validation rule to the report form, make the search also match the phone number, or rewrite one function in `script.js` from scratch.
+I changed matchesQuery in script.js so the search box also matches phone numbers. I added phone to the destructured parameters and to the joined search string. I tested it on Live Server by searching 4469, which left one card, and by searching Baneshwor, which still worked.
 
 - Feature:
 - What I changed or wrote:
